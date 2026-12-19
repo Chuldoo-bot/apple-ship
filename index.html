@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>거창사과 발송목록</title>
+<meta name="description" content="주상우체국 사과 발송목록 엑셀을 쉽고 빠르게">
+<meta name="theme-color" content="#c8102e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="사과발송">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="vendor/xlsx.bundle.js"></script>
+<script src="vendor/supabase.js"></script>
+</head>
+<body>
+<div class="app">
+  <header class="hero big" id="hero"></header>
+  <main>
+    <section class="view" id="v-ship"></section>
+    <section class="view" id="v-send"></section>
+    <section class="view" id="v-book"></section>
+    <section class="view" id="v-stats"></section>
+  </main>
+  <div class="sheet hide" id="sheet"></div>
+  <div class="actbar" id="actbar" hidden></div>
+  <nav class="tabs" id="tabs">
+    <button data-tab="ship"><i>🍎</i>발송 등록</button>
+    <button data-tab="send"><i>📤</i>엑셀 보내기</button>
+    <button data-tab="book"><i>📒</i>주소록</button>
+    <button data-tab="stats"><i>📊</i>현황</button>
+  </nav>
+</div>
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<div class="toast" id="toast"></div>
+<input type="file" id="fileXlsx" accept=".xlsx,.xls,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel" hidden>
+<input type="file" id="fileJson" accept=".json,application/json" hidden>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
