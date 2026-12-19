@@ -1,6 +1,6 @@
 // 오프라인에서도 열리게 앱 파일을 저장해 두는 도우미 (서비스 워커)
 // 앱 파일을 고친 뒤에는 VERSION 숫자를 올려야 폰에 새 버전이 들어가요.
-const VERSION = 'apple-ship-v2';
+const VERSION = 'apple-ship-v3';
 const SHELL = [
   './', './index.html', './manifest.json', './css/style.css',
   './js/app.js', './js/storage.js', './js/config.js', './js/excel.js', './js/utils.js',

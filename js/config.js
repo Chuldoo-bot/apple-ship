@@ -9,5 +9,5 @@
 //   SUPABASE_ANON_KEY : anon / public 키 (공개돼도 괜찮은 키. 로그인 없이는 아무것도 못 봐요)
 //   ⚠️ service_role 키는 절대 넣지 마세요.
 // ─────────────────────────────────────────────────────────────
-export const SUPABASE_URL = '';
-export const SUPABASE_ANON_KEY = '';
+export const SUPABASE_URL = 'https://eragzfsuczgcwskhbcvb.supabase.co';
+export const SUPABASE_ANON_KEY = 'sb_publishable_rVnZZvW6rPkSRo7AqqEpHQ_C4Gm1ED6';
